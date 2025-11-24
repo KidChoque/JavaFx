@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="412.0" prefWidth="368.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="br.com.fatec.controller.Formulario">
+   <children>
+      <GridPane layoutX="14.0" layoutY="64.0" prefHeight="114.0" prefWidth="334.0">
+        <columnConstraints>
+          <ColumnConstraints hgrow="SOMETIMES" maxWidth="145.0" minWidth="10.0" prefWidth="126.0" />
+          <ColumnConstraints hgrow="SOMETIMES" maxWidth="208.0" minWidth="10.0" prefWidth="208.0" />
+        </columnConstraints>
+        <rowConstraints>
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+        </rowConstraints>
+         <children>
+            <Label text="Nome:">
+               <font>
+                  <Font name="Berlin Sans FB" size="14.0" />
+               </font>
+            </Label>
+            <TextField fx:id="txtIdade" prefHeight="25.0" prefWidth="214.0" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+            <TextField fx:id="txtNome" prefHeight="25.0" prefWidth="263.0" GridPane.columnIndex="1" />
+            <Label text="Idade:" GridPane.rowIndex="1">
+               <font>
+                  <Font name="Berlin Sans FB" size="14.0" />
+               </font>
+            </Label>
+         </children>
+      </GridPane>
+      <GridPane layoutX="14.0" layoutY="185.0" prefHeight="30.0" prefWidth="334.0">
+        <columnConstraints>
+          <ColumnConstraints hgrow="SOMETIMES" maxWidth="145.0" minWidth="10.0" prefWidth="122.0" />
+          <ColumnConstraints hgrow="SOMETIMES" maxWidth="148.0" minWidth="10.0" prefWidth="122.0" />
+            <ColumnConstraints hgrow="SOMETIMES" maxWidth="98.0" minWidth="10.0" prefWidth="89.0" />
+        </columnConstraints>
+        <rowConstraints>
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+        </rowConstraints>
+         <children>
+            <RadioButton fx:id="txtMasculino" mnemonicParsing="false" prefHeight="17.0" prefWidth="94.0" text="Masculino" GridPane.columnIndex="1">
+               <toggleGroup>
+                  <ToggleGroup fx:id="SexoRadioGroup" />
+               </toggleGroup>
+               <font>
+                  <Font name="Berlin Sans FB" size="14.0" />
+               </font>
+            </RadioButton>
+            <RadioButton fx:id="txtFeminino" mnemonicParsing="false" text="Feminino" toggleGroup="$SexoRadioGroup" GridPane.columnIndex="2">
+               <font>
+                  <Font name="Berlin Sans FB" size="14.0" />
+               </font>
+            </RadioButton>
+            <Label text="Sexo:">
+               <font>
+                  <Font name="Berlin Sans FB" size="14.0" />
+               </font>
+            </Label>
+         </children>
+      </GridPane>
+      <Label layoutX="112.0" layoutY="29.0" prefHeight="35.0" prefWidth="145.0" text="FORMULÁRIO">
+         <font>
+            <Font name="Berlin Sans FB" size="24.0" />
+         </font>
+      </Label>
+      <Button fx:id="btnInserir" layoutX="17.0" layoutY="243.0" mnemonicParsing="false" onAction="#inserirPessoa" prefHeight="41.0" prefWidth="334.0" text="INSERIR NA COMBO">
+         <font>
+            <Font name="Berlin Sans FB" size="14.0" />
+         </font>
+      </Button>
+      <Button fx:id="btnCriarColecao" layoutX="17.0" layoutY="357.0" mnemonicParsing="false" onAction="#criarColecao" prefHeight="41.0" prefWidth="334.0" text="CRIAR COLEÇÃO E EXIBIR QUANTIDADE">
+         <font>
+            <Font name="Berlin Sans FB" size="14.0" />
+         </font>
+      </Button>
+      <ComboBox fx:id="cbPessoas" layoutX="17.0" layoutY="313.0" onAction="#mostrarPessoa" prefHeight="25.0" prefWidth="334.0" />
+      <Label layoutX="17.0" layoutY="293.0" text="Pessoas cadastradas:">
+         <font>
+            <Font name="Berlin Sans FB" size="14.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>
